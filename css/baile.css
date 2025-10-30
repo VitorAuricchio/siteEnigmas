@@ -1,0 +1,58 @@
+*{
+	margin: 0;
+	padding: 0;
+	border: 0;
+}
+p{
+	text-align: center;
+	font-size: 20px;
+	bottom: 20px;
+	float: left;
+}
+#conta{
+	color: black;
+}
+#aparece{
+	color: yellow;
+}
+#morse{
+	text-align: center;
+	font-size: 80px;
+	float: right;
+	color: #111111;
+}
+#bi{
+	text-align: center;
+	font-size: 80px;
+	float: left;
+	color: #111112;
+}
+#sc{
+	text-align: center;
+	font-size: 80px;
+	float: right;
+	color: ##111112;
+}
+#oi{
+	text-align: center;
+	font-size: 80px;
+	float: left;
+	color: #111112;
+}
+#to{
+	text-align: center;
+	font-size: 80px;
+	float: right;
+	color: #111112;
+}
+#folhas{
+	text-align: center;
+	font-size: 40px;
+	float: right;
+	color: darkblue;
+}
+#quem{
+	text-align: center;
+	font-size: 40px;
+	color: darkblue;
+}

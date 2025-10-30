@@ -1,0 +1,15 @@
+*{
+	margin: 0;
+	padding: 0;
+	border: 0;
+}
+p{
+	text-align: center;
+	font-size: 30px;
+	bottom: 20px;
+	float: left;
+}
+body{
+	background-color:red;
+	overflow-x: hidden; /*ocultar barra horizontal*/
+}
